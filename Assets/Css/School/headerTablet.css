@@ -1,0 +1,26 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+  .mobileh {
+    height: 80px !important;
+  }
+  .headerMobileFilimoSchool {
+    height: 80px !important;
+  }
+  .MheaderBoX {
+    padding-left: 108px !important;
+    padding-right: 108px !important;
+    height: 5rem !important;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1440px;
+    display: flex;
+  }
+  .SignInButton {
+    width: 116px !important;
+    height: 3rem !important;
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+    gap: 0.5rem !important;
+    font-size: 0.875rem !important;
+    line-height: 1.5rem !important;
+  }
+}

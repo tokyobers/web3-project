@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none !important;
+  list-style: none;
+  font-family: FilimoDemoVariableVF;
+  /* outline: 1px solid red; */
+  scrollbar-color: #696767 rgba(0, 0, 0, 0);
+  scrollbar-width: thin;
+  /* outline: 1px solid red; */
+}
+@font-face {
+  font-family: FilimoDemoVariableVF;
+  src: url(../Fonts/FilimoDemoVariableVF.92dc333ccbdc346ce298.woff2);
+}

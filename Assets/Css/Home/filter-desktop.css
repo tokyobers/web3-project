@@ -1,0 +1,63 @@
+@media (min-width: 770px) and (max-width: 2561px) {
+  .accordion-btn-main {
+    display: none;
+  }
+
+  .accBody {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .accBody-inner {
+    width: 100%;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    overflow: visible;
+  }
+
+  .accordion-item {
+    min-width: 0;
+    margin: 0;
+
+    flex: 1;
+  }
+
+  .accordion-header {
+    width: 100%;
+    height: 46px;
+    margin: 0;
+  }
+
+  .accordion-item:has(.apply-filter) {
+    flex: 1.1;
+  }
+
+  .apply-filter {
+    width: 100%;
+    height: 46px;
+  }
+
+  .filter-accordion {
+    width: calc(100% - 80px);
+    max-width: none;
+    padding: 0;
+    margin: 0 auto 30px;
+  }
+
+  .filter-marginbottom {
+    width: 100%;
+    overflow: visible;
+    background-color: #292929;
+    border-radius: 12px;
+    padding: 16px;
+  }
+  .hd-filter {
+    margin: 0 !important;
+  }
+}

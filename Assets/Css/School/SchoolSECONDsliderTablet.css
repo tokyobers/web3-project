@@ -1,0 +1,51 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+  .SchoolSECONDslider {
+    padding: 80px 24px 0;
+    gap: 40px;
+  }
+
+  .mainposter {
+    aspect-ratio: 1072 / 320; 
+  }
+
+  .WayOfLearning {
+    gap: 32px;
+  }
+
+  .WayOfLearning > h2 {
+    font-size: 24px;
+    line-height: 48px;
+  }
+
+  .gradeUL {
+    padding: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 24px;
+  }
+
+  .gradeUL > ul {
+    gap: 16px 16px;
+  }
+
+  .gradeUL > ul > li > a {
+    height: 40px;
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .gradeinformations {
+    gap: 16px;
+  }
+
+  .gradeinformations > li {
+    font-size: 14px !important;
+  }
+
+  .gradeinformations > li > img {
+    width: 24px;
+    height: 24px;
+  }
+  .SchoolSECONDslider-desktop{
+    display: none !important;
+  }
+}

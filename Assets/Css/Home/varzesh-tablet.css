@@ -1,0 +1,80 @@
+@media (min-width: 425px) and (max-width: 769px) {
+  .varzesh-section {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    padding: 24px 38px;
+  }
+
+  .varzesh {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .varzesh .swiper-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px 12px;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+  }
+
+  .varzesh .swiper-slide {
+    width: 100% !important;
+    min-width: 0;
+    min-height: 0;
+    max-height: none;
+    height: auto;
+    margin: 0 !important;
+    display: block;
+  }
+
+  .varzesh .swiper-slide > a {
+    width: 100%;
+    display: block;
+  }
+
+  .varzesh .relativePosition,
+  .varzesh .bluritem {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 0.75;
+  }
+
+  .varzesh .relativePosition::before {
+    padding-top: 0;
+    height: 100%;
+  }
+
+  .varzesh .hotmoviesimg,
+  .varzesh .mainNotblur,
+  .varzesh .blur1,
+  .varzesh .blur2 {
+    height: 100%;
+  }
+
+  .varzesh .hotmoviesimg img,
+  .varzesh .mainNotblur img,
+  .varzesh .blur1 img,
+  .varzesh .blur2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .varzesh .titlehotmovies {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .varzesh .swiper-scrollbar {
+    display: none !important;
+  }
+  .topside-varzesh div {
+    padding: 0 !important;
+  }
+}

@@ -1,0 +1,35 @@
+@media (min-width: 425px) and (max-width: 769px) {
+  .filter-accordion {
+    width: 100%;
+    max-width: none;
+    padding: 0 24px;
+    box-sizing: border-box;
+  }
+
+  .filter-marginbottom {
+    width: 100%;
+  }
+
+  .accordion-btn-main {
+    width: 100%;
+  }
+
+  .accBody {
+    width: 100%;
+  }
+
+  .accBody-inner {
+    width: 100%;
+  }
+
+  .accordion-item {
+    width: auto;
+  }
+
+  .accordion-header,
+  .hd-filter,
+  .apply-filter {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

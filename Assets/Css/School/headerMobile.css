@@ -1,0 +1,112 @@
+header:has(.headerMobileFilimoSchool) {
+  box-shadow: none;
+  background: transparent;
+}
+.mobileh {
+  width: 100%;
+  height: 64px;
+  z-index: 30;
+  top: 0;
+  position: sticky;
+  backdrop-filter: blur(8px);
+  background-color: hsla(0, 0%, 96%, 0.7) !important;
+  transition-duration: 0.2s;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+.headerMobileFilimoSchool {
+  width: 100%;
+  height: 64px;
+}
+.headerMobileFilimoSchool .MheaderBoX {
+  padding: 0 16px;
+  max-width: 1440px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.headerMobileFilimoSchool .filimo-school-logo {
+  width: 121.25px;
+  height: 24px;
+  display: flex;
+  text-decoration: none;
+  color: inherit;
+}
+.filimo-school-logo img {
+  width: auto;
+  height: 100%;
+}
+.SignInButton {
+  width: 88px;
+  height: 32px;
+  position: relative;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+  user-select: none;
+  transition-duration: 0.15s;
+  transition-property:
+    color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(24px);
+  text-decoration-line: none;
+  color: 151515;
+  text-align: center;
+  padding: 0 12px;
+  background-color: rgb(21 21 21 / 0.08);
+  display: inline-flex;
+  white-space: nowrap;
+  overflow: hidden;
+  gap: 4px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.SignInButton span {
+  position: relative;
+  color: #151515;
+}
+.HoshmandTXTbox a {
+  transition-duration: 0.15s;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration-line: none;
+  color: #151515;
+  text-align: center;
+  padding: 0 24px;
+  background-color: #ffffff;
+  border-radius: 999px;
+  white-space: nowrap;
+  overflow: hidden;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+  cursor: pointer;
+  width: 100%;
+  height: 48px;
+  display: inline-flex;
+  position: relative;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 24px;
+}
+.phonePHOTO {
+  overflow: hidden;
+  justify-content: center;
+  align-items: end;
+  flex-shrink: 0.01;
+  width: 100%;
+  height: 270px;
+  display: flex;
+  margin-top: auto;
+}
+.phonePHOTO img {
+  max-width: none;
+  width: 296px;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  pointer-events: none;
+}

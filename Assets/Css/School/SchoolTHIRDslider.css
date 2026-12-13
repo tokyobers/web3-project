@@ -1,0 +1,165 @@
+.SchoolTHIRDslider {
+  padding-top: 80px;
+}
+.STs-top {
+  text-align: center;
+  padding: 0 16px;
+  gap: 4px;
+  align-items: center;
+  flex-direction: column;
+  display: flex;
+}
+.STs-top > span {
+  backdrop-filter: blur(2px);
+  color: #151515;
+  line-height: 16px;
+  font-weight: 500;
+  font-size: 12px;
+  padding: 4px 8px;
+  background-color: rgba(0, 0, 0, 0.08);
+  border-radius: 999px;
+}
+.STs-top > h2 {
+  color: #151515;
+  line-height: 24px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.posterSlider {
+  padding: 0 16px;
+  margin-top: 16px;
+  scrollbar-width: none;
+  overflow-x: auto;
+  gap: 16px;
+  display: flex;
+  scroll-padding-left: 16px;
+  scroll-padding-right: 16px;
+  scroll-snap-type: x mandatory;
+}
+.card1 {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+  width: 296px;
+  display: flex;
+}
+.card1 article {
+  width: 100%;
+  height: 388px;
+  padding-top: 24px;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 1px;
+  display: flex;
+  isolation: isolate;
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  justify-content: space-between;
+  flex-direction: column;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(to top left, #e7e7e7, rgba(231, 231, 236, 0)) border-box;
+}
+.card1 article > img {
+  max-width: none;
+  width: 520.408px;
+  height: 490.432px;
+  z-index: -20;
+  position: absolute;
+  pointer-events: none;
+  left: -229.9px;
+  top: -205.9px;
+  transform: rotate(36.87deg) scaleX(1) scaleY(1);
+}
+.card-sheen-desktop {
+  display: none;
+}
+.card-topside {
+  text-align: center;
+  padding-left: 16px;
+  padding-right: 16px;
+  gap: 16px;
+  align-items: center;
+  flex-direction: column;
+  display: flex;
+}
+.card-topside > div {
+  gap: 4px;
+  flex-direction: column;
+  display: flex;
+}
+.card-topside > div > h3 {
+  color: #151515;
+  line-height: 24px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.card-topside > div > p {
+  color: rgb(68 68 68 / 1);
+  line-height: 24px;
+  font-size: 14px;
+}
+.card-topside a {
+  width: 100%;
+  height: 48px;
+  transition-duration: 0.15s;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration-line: none;
+  color: #151515;
+  gap: 8px;
+  justify-content: center;
+  position: relative;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 24px;
+  align-items: center;
+  user-select: none;
+  cursor: pointer;
+  display: inline-flex;
+  text-align: center;
+  background-color: #ffffff;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #1515151f;
+  border-radius: 999px;
+  white-space: nowrap;
+  overflow: hidden;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.card-topside a > img {
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  display: flex;
+  position: relative;
+}
+.cardPHOTO img {
+  width: 100%;
+  display: block;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  height: auto;
+}
+.pagonation-posterslider {
+  height: 8px;
+  width: 100%;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.roundedBall {
+  width: 6px;
+  height: 6px;
+  background-color: rgba(0, 0, 0, 0.12);
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+.roundedBall.active {
+  background-color: #151515;
+}

@@ -1,0 +1,18 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+  .AzMoalemBeporsTXT {
+    line-height: 1.5rem;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  .AzMoalemBepors-fullbox .firstbox .topside > div > h3 {
+    color: #151515;
+    line-height: 2.5rem;
+    font-weight: 700;
+    font-size: 24px;
+  }
+  .AzMoalemBepors-fullbox .firstbox .topside > div > p {
+    color: rgb(68 68 68 / 1);
+    line-height: 1.5rem;
+    font-size: 0.875rem;
+  }
+}

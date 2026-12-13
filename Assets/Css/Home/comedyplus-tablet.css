@@ -1,0 +1,74 @@
+@media (min-width: 425px) and (max-width: 769px) {
+  .comedyplus-section {
+    width: 100%;
+    max-width: none;
+    padding: 24px 38px;
+  }
+
+  .comedyPlus {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .comedyPlus .swiper-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px 12px;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+  }
+
+  .comedyPlus .swiper-slide {
+    width: 100% !important;
+    min-width: 0;
+    min-height: 0;
+    max-height: none;
+    height: auto;
+    margin: 0 !important;
+    display: block;
+  }
+
+  .comedyPlus .swiper-slide > a {
+    width: 100%;
+    display: block;
+  }
+
+  .comedyPlus .relativePosition,
+  .comedyPlus .bluritem {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 0.75;
+  }
+
+  .comedyPlus .comedyimg,
+  .comedyPlus .mainNotblur,
+  .comedyPlus .blur1,
+  .comedyPlus .blur2 {
+    height: 100%;
+  }
+
+  .comedyPlus .comedyimg img,
+  .comedyPlus .mainNotblur img,
+  .comedyPlus .blur1 img,
+  .comedyPlus .blur2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .comedyPlus .titleComedy {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .comedyPlus .swiper-scrollbar {
+    display: none !important;
+  }
+  .topside-comedyplus div {
+    padding: 0 !important;
+  }
+}

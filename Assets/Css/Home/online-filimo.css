@@ -1,0 +1,341 @@
+.online-filimo {
+  width: 100%;
+  height: auto;
+  padding: 24px 16px;
+  position: relative;
+  max-width: 479px;
+  /* background-color: #696767; */
+}
+.topside-listmovie-mobile {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 550;
+}
+.topside-listmovie-mobile > h2 {
+  width: auto;
+  height: 24px;
+  font-size: 14px;
+  color: #e8e8e8;
+  margin-bottom: 16px;
+}
+.topside-listmovie-mobile > h2 > a {
+  color: #e8e8e8;
+}
+.topside-listmovie-mobile > div {
+  width: 44px;
+  height: 24px;
+  white-space: nowrap;
+  display: flex !important;
+  align-items: center;
+  justify-content: end;
+  color: #f5b83f;
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+.topside-listmovie-mobile > div > a {
+  color: #f5b83f;
+  font-size: 12px;
+  margin-right: 16px;
+  display: flex !important;
+  align-items: center;
+}
+.movie_thumbplay {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  padding-top: 16px;
+}
+.movie_thumbplay .swiper-slide {
+  width: 75%;
+  height: auto;
+}
+.movie_thumbplay .posters {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 10px;
+}
+.movie_thumbplay .posters > div {
+  width: 100%;
+  display: flex !important;
+  position: relative;
+}
+.movie_thumbplay .posters > div::before {
+  padding-top: 62.5%;
+  z-index: 1;
+  content: "";
+  width: auto;
+  display: block;
+  border-radius: 8px;
+  background: linear-gradient(
+    180deg,
+    rgba(12, 12, 12, 0) 64.6%,
+    rgba(12, 12, 12, 0.022524) 67.27%,
+    rgba(12, 12, 12, 0.049578) 69.45%,
+    rgba(12, 12, 12, 0.0813081) 71.23%,
+    rgba(12, 12, 12, 0.117861) 72.73%,
+    rgba(12, 12, 12, 0.159381) 74.04%,
+    rgba(12, 12, 12, 0.206017) 75.27%,
+    rgba(12, 12, 12, 0.257913) 76.53%,
+    rgba(12, 12, 12, 0.315215) 77.91%,
+    rgba(12, 12, 12, 0.378071) 79.53%,
+    rgba(12, 12, 12, 0.446626) 81.49%,
+    rgba(12, 12, 12, 0.521026) 83.89%,
+    rgba(12, 12, 12, 0.601417) 86.83%,
+    rgba(12, 12, 12, 0.687946) 90.43%,
+    rgba(12, 12, 12, 0.780758) 94.79%,
+    rgba(12, 12, 12, 0.88) 100%
+  );
+}
+.photo-poster {
+  border-radius: 8px;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  right: 0;
+}
+.photo-poster > img {
+  border-radius: 8px;
+  position: relative !important;
+  height: 100% !important;
+  width: 100% !important;
+  vertical-align: middle;
+  border: 0;
+}
+.titleOfMovies {
+  height: 32px;
+  position: absolute;
+  bottom: 0;
+  padding: 0 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  z-index: 2;
+}
+.titleOfMovies .filimo-logo {
+  align-items: center;
+  display: inline-flex;
+}
+.titleOfMovies .filimo-logo > img {
+  margin-left: 4px;
+}
+
+.titleOfMovies .filimo-logo > span {
+  font-weight: 550;
+  font-size: 14px;
+  line-height: 16px;
+  color: #e8e8e8;
+}
+.hideinfo {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.8) 100%
+  );
+
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+
+  z-index: 2;
+  border-radius: 8px;
+}
+.posters:hover .hideinfo {
+  opacity: 1;
+  visibility: visible;
+}
+.bottomboxinfo {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 8px;
+}
+.bottomboxinfo > div {
+  /* margin-bottom: 8px; */
+  align-items: center;
+  display: flex !important;
+  flex-direction: column;
+  align-items: start;
+}
+.thumbplay_name {
+  margin-bottom: 4px;
+  color: #e8e8e8;
+  font-size: 12px;
+}
+.thumbplay_description {
+  margin-bottom: 4px;
+  color: #e8e8e8;
+  font-size: 12px;
+}
+.topsidevige {
+  width: 100%;
+  height: 40px;
+  padding: 8px;
+  top: 0;
+  z-index: 2;
+  justify-content: end;
+  position: absolute;
+  display: flex !important;
+  align-items: center;
+}
+.onlineEkran {
+  width: 61.49px;
+  height: 24px;
+  display: flex !important;
+  align-items: center;
+}
+.onlineEkran > div {
+  font-size: 10px;
+  line-height: 16px;
+  border-radius: 800px;
+  padding: 4px 8px;
+  background-color: #e94242;
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.imdbmovie {
+  width: 100%;
+  height: 24px;
+  margin-bottom: 8px;
+  display: flex !important;
+  align-items: center;
+}
+.imdbBox {
+  width: 65.68px;
+  height: 24px;
+  background-color: rgba(4, 4, 4, 0.25) !important;
+  backdrop-filter: blur(20px);
+  font-size: 12px;
+  line-height: 16px;
+  border-radius: 800px;
+  padding: 4px 8px;
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.toxidermi-vije {
+  height: 93.04px;
+}
+.odyssevije {
+  height: 93.04px;
+}
+.doreamirvije {
+  height: 64px;
+}
+.imdbBox > img {
+  margin-left: 4px;
+}
+.likesMovies {
+  width: 57.67px;
+  height: 24px;
+  margin-left: 8px;
+  margin-right: 0;
+  background-color: rgba(4, 4, 4, 0.25);
+  backdrop-filter: blur(20px);
+  font-size: 12px;
+  line-height: 16px;
+  border-radius: 800px;
+  padding: 4px 8px;
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.likesMovies > img {
+  margin-left: 4px;
+}
+.topsidejive6 {
+  width: 100%;
+  height: 40px;
+  top: 0;
+  z-index: 2;
+  padding: 8px;
+  justify-content: space-between;
+  align-items: center;
+  display: flex !important;
+  position: absolute;
+}
+.topsidejive6 > div {
+  width: 56px;
+  height: 24px;
+  display: flex;
+}
+.gooshSvg {
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+  margin: 0 0 0 8px;
+  background-color: rgba(4, 4, 4, 0.9);
+  color: #e8e8e8;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 800px;
+}
+.selectSvg {
+  width: 24px;
+  height: 24px;
+  padding: 4px;
+  margin: 0 0 0 8px;
+  background-color: rgba(4, 4, 4, 0.9);
+  color: #e8e8e8;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 800px;
+}
+.online-filimoSwiper .swiper-scrollbar {
+  height: 4px !important;
+  background: #696767 rgba(0, 0, 0, 0) !important;
+  border-radius: 10px;
+}
+
+.online-filimoSwiper .swiper-scrollbar .swiper-scrollbar-drag {
+  background: #696767 !important;
+  border-radius: 10px;
+}
+.online-filimoSwiper .topside-ekhtesasi-filimo {
+  width: 100%;
+  height: 40px;
+  padding: 8px;
+  top: 0;
+  right: 0;
+  z-index: 3;
+  position: absolute;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.online-filimoSwiper .topside-ekhtesasi-filimo > div {
+  display: flex !important;
+  align-items: center;
+}
+
+.gooshSvg img,
+.selectSvg img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

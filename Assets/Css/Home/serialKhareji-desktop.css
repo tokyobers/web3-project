@@ -1,0 +1,116 @@
+@media (min-width: 770px) and (max-width: 2561px) {
+  .serialKhareji-section {
+    width: 100%;
+    max-width: none;
+    padding: 24px 38px 80px;
+  }
+  .serialKhareji .swiper-slide {
+    width: 167.211px;
+    /* margin-left: 12px; */
+    max-height: none;
+    height: auto;
+    display: block;
+  }
+  .serialKhareji .relativePosition {
+    position: relative;
+  }
+
+  .serialKhareji .relativePosition .hideinfo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.3s ease,
+      visibility 0.3s ease;
+  }
+
+  .serialKhareji .relativePosition:hover .hideinfo {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .serialKhareji .relativePosition.bluritem .blur1,
+  .serialKhareji .relativePosition.bluritem .blur2 {
+    transition: opacity 0.3s ease;
+  }
+
+  .serialKhareji .relativePosition.bluritem:hover .blur1,
+  .serialKhareji .relativePosition.bluritem:hover .blur2 {
+    opacity: 0;
+  }
+  /* .serialKhareji {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .serialKhareji .swiper-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px 12px;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+  }
+
+  .serialKhareji .swiper-slide {
+    width: 100% !important;
+    min-width: 0;
+    min-height: 0;
+    max-height: none;
+    height: auto;
+    margin: 0 !important;
+    display: block;
+  }
+
+  .serialKhareji .swiper-slide > a {
+    width: 100%;
+    display: block;
+  }
+
+  .serialKhareji .relativePosition,
+  .serialKhareji .bluritem {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 0.75;
+  }
+
+  .serialKhareji .relativePosition::before {
+    padding-top: 0;
+    height: 100%;
+  }
+
+  .serialKhareji .hotmoviesimg,
+  .serialKhareji .mainNotblur,
+  .serialKhareji .blur1,
+  .serialKhareji .blur2 {
+    height: 100%;
+  }
+
+  .serialKhareji .hotmoviesimg img,
+  .serialKhareji .mainNotblur img,
+  .serialKhareji .blur1 img,
+  .serialKhareji .blur2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .serialKhareji .titlehotmovies {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .serialKhareji .swiper-scrollbar {
+    display: none !important;
+  }
+  .topside-serialKhareji div {
+    padding: 0 !important;
+  } */
+}

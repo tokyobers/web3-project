@@ -1,0 +1,80 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+  .withFilimoSchool {
+    padding-top: 3.5rem !important;
+    gap: 2.5rem;
+    /* height: 757.69px; */
+  }
+  .withFilimoSchoolTOPSIDE {
+    height: auto;
+  }
+
+  .withFilimoSchoolTOPSIDE > div > p {
+    line-height: 2rem;
+    font-size: 1.5rem;
+  }
+  .withFilimoSchoolTOPSIDE > div > h1 {
+    line-height: 64px;
+    font-size: 40px;
+    height: 144px;
+  }
+  .pictureBOX {
+    width: 100%;
+    max-width: 516px;
+    height: auto;
+    aspect-ratio: 516 / 426;
+    position: relative;
+  }
+
+  .picture-student {
+    width: 100%;
+    max-width: 516px;
+    height: auto;
+    aspect-ratio: 516 / 426;
+  }
+
+  .picture-student img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .filimo-button-signin {
+    width: 516px;
+    max-width: 100%;
+    height: 48px !important;
+    flex-shrink: 0;
+    align-self: center;
+    margin-top: 0;
+  }
+  .moalemKhososi {
+    width: 147.86px;
+    height: 30px;
+    top: 10%;
+    right: 5%;
+    transform: none;
+    font-size: 14px;
+  }
+
+  .dastyar {
+    width: 147.86px;
+    height: 30px;
+    top: 45%;
+    left: 1%;
+    transform: none;
+    font-size: 14px;
+  }
+  .ul-box {
+    height: auto;
+  }
+
+  .ul-box > ul {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    height: auto;
+    padding: 40px 16px;
+  }
+  .desktop-schoolTOPslide {
+    display: none !important;
+  }
+  .ul-box-desktop {
+    display: none !important;
+  }
+}

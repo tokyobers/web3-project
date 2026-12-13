@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1440" height="544" viewBox="0 0 1440 544" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_0_4" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="544">
+<rect id="Rectangle 8365" width="1440" height="544" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_4)">
+<g id="Filimo-School-Logomark-Green" opacity="0.6" filter="url(#filter0_f_0_4)">
+<path d="M1187.36 282.113L328.564 -469.794L390.366 -532.542L1276.57 308.3L645.161 926.787L-556.694 395.134L-115.047 -37.976L972.709 491.969L1003.12 462.184L-51.8952 -99.8355L11.257 -161.695L1033.52 432.4L1063.93 402.616L74.3534 -223.5L137.506 -285.36L1094.34 372.832L1124.69 343.102L200.658 -347.219L263.994 -408.958L1155.09 313.318L1187.36 282.113Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_4)" fill-opacity="0.8"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_4" x="-626.694" y="-602.542" width="1973.27" height="1599.33" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="35" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<linearGradient id="paint0_linear_0_4" x1="-219.482" y1="-74.5567" x2="-87.6668" y2="621.986" gradientUnits="userSpaceOnUse">
+<stop stop-color="#151515"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

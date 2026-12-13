@@ -1,0 +1,79 @@
+@media (min-width: 425px) and (max-width: 769px) {
+  .serialKhareji-section {
+    width: 100%;
+    max-width: none;
+    padding: 24px 38px 80px;
+  }
+
+  .serialKhareji {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .serialKhareji .swiper-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px 12px;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+  }
+
+  .serialKhareji .swiper-slide {
+    width: 100% !important;
+    min-width: 0;
+    min-height: 0;
+    max-height: none;
+    height: auto;
+    margin: 0 !important;
+    display: block;
+  }
+
+  .serialKhareji .swiper-slide > a {
+    width: 100%;
+    display: block;
+  }
+
+  .serialKhareji .relativePosition,
+  .serialKhareji .bluritem {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 0.75;
+  }
+
+  .serialKhareji .relativePosition::before {
+    padding-top: 0;
+    height: 100%;
+  }
+
+  .serialKhareji .hotmoviesimg,
+  .serialKhareji .mainNotblur,
+  .serialKhareji .blur1,
+  .serialKhareji .blur2 {
+    height: 100%;
+  }
+
+  .serialKhareji .hotmoviesimg img,
+  .serialKhareji .mainNotblur img,
+  .serialKhareji .blur1 img,
+  .serialKhareji .blur2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .serialKhareji .titlehotmovies {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .serialKhareji .swiper-scrollbar {
+    display: none !important;
+  }
+  .topside-serialKhareji div {
+    padding: 0 !important;
+  }
+}

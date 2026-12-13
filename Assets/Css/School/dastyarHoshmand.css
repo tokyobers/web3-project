@@ -1,0 +1,106 @@
+.dastyarHoshmand {
+  padding: 80px 16px 0;
+}
+.itemGapHoshmand {
+  padding: 32px 16px 0;
+  background-color: rgb(21 21 21 / 1);
+  border-radius: 16px;
+  overflow: hidden;
+  gap: 24px;
+  align-items: center;
+  flex-direction: column;
+  height: 641px;
+  display: flex;
+  isolation: isolate;
+  position: relative;
+}
+.itemGapHoshmand > img {
+  z-index: -10;
+  inset: 0;
+  position: absolute;
+  pointer-events: none;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.HoshmandTXTbox {
+  width: 100%;
+  height: 317.86px;
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.HoshmandTXTbox > div:first-child {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: -20px;
+}
+
+.HoshmandTXTbox > div:first-child img {
+  position: static;
+  width: 60px;
+  height: 57.78px;
+  object-fit: contain;
+}
+
+.bottomtxtbox {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+}
+.bottomtxtbox {
+  gap: 4px;
+  flex-direction: column;
+  width: 100%;
+  display: flex;
+}
+.bottomtxtbox > h2 {
+  color: white;
+  line-height: 24px;
+  font-weight: 700;
+  /* font-size: 16px; */
+  font-size: clamp(14px, 4vw, 16px);
+}
+.bottomtxtbox > p {
+  color: rgb(175 175 175 / 1);
+  line-height: 24px;
+  font-size: clamp(12px, 4vw, 14px);
+}
+.HoshmandTXTbox > ul {
+  gap: 8px;
+  width: 100%;
+  display: flex;
+  list-style: none;
+  flex-direction: column;
+  padding: 0;
+}
+
+.HoshmandTXTbox > ul > li {
+  gap: 4px;
+  align-items: center;
+  display: flex;
+}
+
+.HoshmandTXTbox > ul > li > img {
+  position: static;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.HoshmandTXTbox > ul > li > span {
+  color: #fff;
+  font-size: clamp(12px, 4vw, 14px);
+  line-height: 24px;
+  text-align: right;
+}

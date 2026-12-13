@@ -1,0 +1,64 @@
+.bluebox-section {
+  background:
+    linear-gradient(
+      103.55deg,
+      rgba(140, 199, 255, 0.85) 8.33%,
+      rgba(219, 237, 255, 0.6) 45.83%,
+      hsla(0, 0%, 100%, 0) 91.67%
+    ),
+    #fff;
+  padding-top: 5rem;
+  padding-bottom: 3rem;
+  overflow: hidden;
+  margin-top: 5rem;
+  isolation: isolate;
+  position: relative;
+}
+.blueFullBox {
+  gap: 2rem;
+  align-items: center;
+  flex-direction: column;
+  display: flex;
+}
+.blueFullBox .blueinsideBox {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  gap: 1.75rem;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  display: flex;
+}
+.blueFullBox .blueinsideBox > h2 {
+  color: #151515;
+  line-height: 1.5rem;
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+}
+.blueinsideBox > ul {
+  gap: 1rem;
+  flex-direction: column;
+  width: 100%;
+  display: flex;
+  list-style: none;
+}
+.blueinsideBox > ul > li {
+  text-align: right;
+  gap: 0.25rem;
+  flex-direction: column;
+  display: flex;
+}
+.blueinsideBox > ul > li > h3 {
+  color: #151515;
+  letter-spacing: -0.308px;
+  line-height: 21px;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+.blueinsideBox > ul > li > p {
+  color: rgb(68 68 68 / 1);
+  letter-spacing: -0.264px;
+  line-height: 18px;
+  font-size: 0.75rem;
+}

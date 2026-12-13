@@ -1,0 +1,286 @@
+.school-page main {
+  background-color: transparent;
+}
+.SchoolTOPslider {
+  position: relative;
+}
+.SchoolTOPslider > img {
+  display: block;
+  z-index: -10;
+  top: -64px;
+  left: 0;
+  right: 0;
+  position: absolute;
+  pointer-events: none;
+  width: 100%;
+}
+.withFilimoSchool {
+  width: 100%;
+  height: auto;
+  min-height: 521.96px;
+  padding: 48px 16px 0 16px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-direction: column;
+  max-width: 1072px;
+  position: relative;
+  margin: 0 auto;
+}
+.withFilimoSchoolTOPSIDE {
+  width: 100%;
+  height: 108px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.withFilimoSchoolTOPSIDE > div {
+  width: 100%;
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+  align-items: center;
+}
+.withFilimoSchoolTOPSIDE > div > p {
+  color: #6f6f6f;
+  line-height: 24px;
+  font-weight: 700;
+  font-size: 16px;
+}
+.withFilimoSchoolTOPSIDE > div > h1 {
+  width: 100%;
+  height: 80px;
+  color: #1e1e1e;
+  line-height: 40px;
+  font-weight: 700;
+  /* white-space: pre-line; */
+  font-size: 24px;
+  text-align: center;
+}
+.pictureBOX {
+  width: 100%;
+  /* max-height: 325.98px; */
+  height: auto;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+}
+.picture-student {
+  width: 320px;
+  height: 270px;
+  position: relative;
+}
+.picture-student img {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  opacity: 1;
+}
+.picture-student img {
+  opacity: 0;
+  animation: showPicture 8s infinite steps(1, end);
+}
+
+.picture-student img:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.picture-student img:nth-child(2) {
+  animation-delay: 2s;
+}
+
+.picture-student img:nth-child(3) {
+  animation-delay: 4s;
+}
+
+.picture-student img:nth-child(4) {
+  animation-delay: 6s;
+}
+
+@keyframes showPicture {
+  0%,
+  24.99% {
+    opacity: 1;
+  }
+
+  25%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.moalemKhososi {
+  width: 121.61px;
+  height: 24px;
+  backdrop-filter: blur(10px);
+  color: #151515;
+  line-height: 16px;
+  font-weight: 500;
+  font-size: 12px;
+  padding: 0 8px;
+  background-color: rgba(85, 238, 154, 0.12);
+  border: 2px solid rgb(247 247 248 / 1);
+  white-space: nowrap;
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  top: 12px;
+  right: calc(50% - 164px);
+  z-index: 2;
+  position: absolute;
+  border-radius: 999px;
+}
+.moalemKhososi img {
+  width: 20px;
+  height: 20px;
+}
+.dastyar {
+  width: 125.86px;
+  height: 24px;
+  backdrop-filter: blur(10px);
+  color: #151515;
+  line-height: 16px;
+  font-weight: 500;
+  font-size: 12px;
+  padding: 0 8px;
+  background-color: rgba(0, 0, 0, 0.12);
+  border: 1px solid rgb(255 255 255 / 1);
+  border-radius: 999px;
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  top: 80px;
+  left: calc(50% - 160px);
+  position: absolute;
+}
+.filimo-button-signin {
+  width: 100%;
+  height: 48px !important;
+  transition-duration: 0.15s;
+  color: #ffffff;
+  text-align: center;
+  padding: 0 24px;
+  background-color: #e63421;
+  border-radius: 999px;
+  white-space: nowrap;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.filimo-button-signin span {
+  position: relative;
+}
+.afterWithFilimoSchool {
+  width: 100%;
+  height: 123.98px;
+  padding-top: 40px;
+  gap: 12px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+}
+.studentsProfile {
+  width: 136px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+}
+.studentsProfile img {
+  width: 32px;
+  height: 32px;
+  border: 2px solid rgb(255 255 255 / 1);
+  border-radius: 999px;
+  margin-right: -6px;
+}
+.studentsProfile span {
+  backdrop-filter: blur(20px);
+  color: #151515;
+  line-height: 16px;
+  font-weight: 700;
+  font-size: 10px;
+  padding-top: 2px;
+  background-color: rgba(242, 79, 79, 0.08);
+  border: 2px solid rgb(255 255 255 / 1);
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-right: -6px;
+}
+.infostudents {
+  width: 168.17px;
+  height: 40px;
+  white-space: nowrap;
+  align-items: center;
+  flex-direction: column;
+  display: flex;
+}
+.infoBoldTXT {
+  color: #151515;
+  line-height: 22px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.infoMediumTXT {
+  color: rgb(111 111 111 / 1);
+  line-height: 18px;
+  font-weight: 500;
+  font-size: 12px;
+}
+.ul-box {
+  width: 100%;
+  height: 190px;
+}
+.ul-box > ul {
+  height: 100%;
+  text-align: center;
+  padding: 40px 16px 0;
+  row-gap: 16px;
+  column-gap: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 1072px;
+  display: grid;
+  margin: 0 auto;
+  position: relative;
+}
+.ul-box > ul > li {
+  gap: 4px;
+  flex-direction: column;
+  align-items: center;
+  display: flex;
+}
+.spanONE {
+  color: #151515;
+  line-height: 24px;
+  font-weight: 900;
+  font-size: 16px;
+}
+.spanTWO {
+  letter-spacing: -0.308px;
+  flex-direction: column;
+  display: flex;
+}
+.spanTWO:first-child {
+  color: #1e1e1e;
+  line-height: 1.5;
+  font-weight: 700;
+  font-size: 14px;
+}
+.spanLastChild {
+  color: #6f6f6f !important;
+  line-height: 1.5;
+  font-weight: 500;
+  font-size: 12px;
+}
+.desktop-schoolTOPslide {
+  display: none !important;
+}
+.ul-box-desktop {
+  display: none !important;
+}

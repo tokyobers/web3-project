@@ -1,0 +1,172 @@
+@media (min-width: 770px) and (max-width: 2561px) {
+  main {
+    background-color: #151515;
+  }
+  .mobile-sliders {
+    display: none;
+  }
+
+  .desktop-slider {
+    width: 100%;
+    height: 807.54px;
+    position: relative;
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .firstSliders-desktop {
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+
+  .firstSliders-desktop .swiper-wrapper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .firstSliders-desktop .swiper-pagination {
+    z-index: 5;
+  }
+
+  .firstSliders-desktop .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background: #858585;
+    opacity: 1;
+  }
+
+  .firstSliders-desktop .swiper-pagination-bullet-active {
+    background: #fff;
+  }
+  .firstSliders-desktop .sections-slider > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  .main-informations1 {
+    width: auto;
+    height: auto;
+    bottom: 280px;
+    align-items: flex-start;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    z-index: 4;
+    margin: 0 auto;
+    right: 400px;
+  }
+  .top-info1 {
+    width: auto;
+    height: auto;
+  }
+  .top-info1 .movieLOGO {
+    width: auto;
+    height: auto;
+  }
+
+  .top-info1 img {
+    width: auto;
+    height: auto;
+  }
+  .bottom-info1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .bottom-info1 > div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .bottom-info1 > p {
+    width: 100%;
+    text-align: center;
+  }
+  .main-informations1,
+  .odysseinfo,
+  .heartofthebeastinfo {
+    width: auto;
+    height: auto;
+    position: absolute;
+    right: 6%;
+    top: 40%;
+    bottom: auto;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: right;
+    padding: 0;
+    margin: 0;
+    z-index: 4;
+  }
+
+  .top-info1 {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .top-info1 .movieLOGO {
+    width: auto;
+    height: auto;
+    max-width: none;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .top-info1 .movieLOGO img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+    position: relative !important;
+  }
+  .middle-info1 {
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .bottom-info1 {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: right;
+  }
+
+  .bottom-info1 > div {
+    width: auto;
+    height: auto;
+  }
+
+  .bottom-info1 > p {
+    width: auto;
+    text-align: right;
+  }
+
+  /* حذف اندازه‌های اختصاصی قبلی لوگوها در دسکتاپ */
+
+
+  .bottom-info1 > p {
+    display: none !important;
+  }
+  
+}

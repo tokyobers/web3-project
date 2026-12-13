@@ -1,0 +1,235 @@
+.comedyplus-section {
+  width: 100%;
+  position: relative;
+  padding: 24px 16px 24px 0px;
+  max-width: 479px;
+  height: auto;
+}
+.topside-comedyplus {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 550;
+}
+.topside-comedyplus > h2 {
+  width: auto;
+  height: 24px;
+  font-size: 14px;
+  color: #e8e8e8;
+  margin-bottom: 16px;
+}
+.topside-comedyplus > h2 > a {
+  color: #e8e8e8;
+}
+.topside-comedyplus > div {
+  width: 44px;
+  height: 24px;
+  white-space: nowrap;
+  display: flex !important;
+  align-items: center;
+  justify-content: end;
+  color: #f5b83f;
+  font-size: 12px;
+  margin-bottom: 16px;
+  padding-left: 16px;
+}
+.topside-comedyplus > div > a {
+  color: #f5b83f;
+  font-size: 12px;
+  margin-right: 16px;
+  display: flex !important;
+  align-items: center;
+}
+.comedyPlus {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  padding-top: 16px !important;
+}
+.comedyPlus .swiper-slide {
+  width: 40%;
+  height: auto;
+  margin-bottom: 24px;
+  min-height: 178.82px;
+  max-height: 230.49px;
+
+  display: inline-block;
+}
+.comedyPlus .swiper-slide a {
+  width: 100%;
+  height: auto;
+}
+.relativePosition {
+  width: 100%;
+  display: flex !important;
+  position: relative;
+  min-height: 154.83px;
+  max-height: 206.5px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.relativePosition > .topsidecomedy {
+  padding: 8px;
+  top: 0;
+  z-index: 2;
+  position: absolute;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.relativePosition > .topsidecomedy > div {
+  display: flex;
+}
+.gooshicon {
+  width: 24px;
+  height: 24px;
+  margin-left: 8px;
+  padding: 4px;
+  border-radius: 800px;
+  background-color: rgba(4, 4, 4, 0.9);
+  color: #e8e8e8;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: default;
+}
+.comedyPlus .comedyimg {
+  border-radius: 8px;
+  background-color: #282828;
+  display: flex !important;
+  width: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  right: 0;
+}
+.comedyPlus .relativePosition::before {
+  z-index: 1;
+  content: "";
+  width: auto;
+  display: block;
+  border-radius: 8px;
+  padding-top: 133.4%;
+  background: linear-gradient(
+    180deg,
+    rgba(12, 12, 12, 0) 64.6%,
+    rgba(12, 12, 12, 0.022524) 67.27%,
+    rgba(12, 12, 12, 0.049578) 69.45%,
+    rgba(12, 12, 12, 0.0813081) 71.23%,
+    rgba(12, 12, 12, 0.117861) 72.73%,
+    rgba(12, 12, 12, 0.159381) 74.04%,
+    rgba(12, 12, 12, 0.206017) 75.27%,
+    rgba(12, 12, 12, 0.257913) 76.53%,
+    rgba(12, 12, 12, 0.315215) 77.91%,
+    rgba(12, 12, 12, 0.378071) 79.53%,
+    rgba(12, 12, 12, 0.446626) 81.49%,
+    rgba(12, 12, 12, 0.521026) 83.89%,
+    rgba(12, 12, 12, 0.601417) 86.83%,
+    rgba(12, 12, 12, 0.687946) 90.43%,
+    rgba(12, 12, 12, 0.780758) 94.79%,
+    rgba(12, 12, 12, 0.88) 100%
+  );
+}
+.comedyimg img {
+  width: 100%;
+  height: 100%;
+}
+.titleComedy {
+  width: 100%;
+  height: 16px;
+  display: flex !important;
+  align-items: center;
+  margin-top: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.titleComedy span {
+  font-size: 12px;
+  font-weight: 430;
+  color: #e8e8e8;
+  line-height: 16px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bluritem {
+  width: 100%;
+  display: flex !important;
+  position: relative;
+  min-height: 154.83px;
+  max-height: 206.5px;
+  overflow: visible;
+  border-radius: 8px;
+}
+
+.relativePosition .blur1 {
+  width: 90%;
+  height: 100%;
+  top: -8px;
+  left: 0;
+  right: 0;
+  margin: auto;
+  position: absolute;
+  z-index: 1;
+  opacity: 0.5;
+}
+
+.relativePosition .blur1 > img {
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.relativePosition .blur2 {
+  width: 80%;
+  height: 100%;
+  top: -16px;
+  left: 0;
+  right: 0;
+  margin: auto;
+  position: absolute;
+  z-index: 0;
+  opacity: 0.3;
+}
+
+.relativePosition .blur2 > img {
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.relativePosition .mainNotblur {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  border-radius: 8px;
+}
+
+.relativePosition .mainNotblur > img {
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.comedyplus-section .swiper-scrollbar {
+  height: 3px !important;
+  background: #696767 rgba(0, 0, 0, 0) !important;
+  border-radius: 10px;
+}
+
+.comedyplus-section .swiper-scrollbar .swiper-scrollbar-drag {
+  background: #696767 !important;
+  border-radius: 10px;
+}

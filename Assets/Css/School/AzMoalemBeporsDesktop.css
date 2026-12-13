@@ -1,0 +1,85 @@
+@media (min-width: 1025px) {
+  .AzMoalemBepors {
+    padding-top: 6rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .AzMoalemBeporsTXT {
+    font-size: 1rem;
+    line-height: 24px;
+  }
+
+  .AzMoalemBepors-fullbox {
+    max-width: 1072px;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 20px;
+    margin-top: 1.5rem;
+  }
+
+  .AzMoalemBepors-fullbox .firstbox {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 642px;
+    padding: 2.5rem 2rem 2rem;
+    border-radius: 24px;
+    gap: 2.5rem;
+  }
+
+  .AzMoalemBepors-fullbox .firstbox .topside {
+    gap: 1.5rem;
+  }
+
+  .AzMoalemBepors-fullbox .firstbox .topside > div > h3 {
+    font-size: 24px;
+    line-height: 2.5rem;
+  }
+
+  .AzMoalemBepors-fullbox .firstbox .topside > div > p {
+    font-size: 14px;
+  }
+
+  .AzMoalemBepors-fullbox .firstbox .topside > a {
+    width: 330px;
+    max-width: 100%;
+  }
+
+  .AzMoalemBepors-fullbox .middleside {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    aspect-ratio: 260 / 168;
+    margin-inline: auto;
+  }
+
+  .AzMoalemBepors-fullbox .middleside > img {
+    width: 100%;
+    left: 0;
+  }
+
+  .AzMoalemBepors-fullbox .prizeside {
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    aspect-ratio: 328 / 250;
+    margin-top: auto;
+    margin-inline: auto;
+  }
+
+  .AzMoalemBepors-fullbox .prizeside > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    object-fit: contain;
+  }
+  .AzMoalemBepors-fullbox .endside li > span {
+    font-size: 1rem;
+  }
+
+  .secondbox {
+    padding-bottom: 0 !important;
+  }
+}

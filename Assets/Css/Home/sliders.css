@@ -1,0 +1,276 @@
+.home-page main {
+  background-color: #151515 !important;
+}
+.mobile-sliders {
+  width: 100%;
+  height: 556.62px;
+  /* margin-top: -106px; */
+  margin-bottom: 0;
+  position: relative;
+  opacity: 1;
+  margin-left: 0px;
+  transition:
+    transform 700ms ease-in-out,
+    opacity 700ms ease-in-out;
+  flex-shrink: 0;
+}
+.firstSliders .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: #858585;
+  opacity: 1;
+}
+
+.firstSliders .swiper-pagination-bullet-active {
+  background: #fff;
+}
+.sections-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  user-select: none;
+}
+.sections-slider::before {
+  background: linear-gradient(
+    to top,
+    rgb(21, 21, 21) 20%,
+    rgba(0, 0, 0, 0) 50%
+  );
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  content: "";
+}
+.main-informations1 {
+  width: 100%;
+  height: 229.03px;
+  text-align: center;
+  bottom: 25px;
+  align-items: start;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  z-index: 4;
+  padding-left: 16px;
+  padding-right: 16px;
+  max-width: 479px;
+}
+.top-info1 {
+  width: 100%;
+  height: 135.96px;
+}
+.movieLOGO {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 16px;
+  max-width: 186px;
+  display: inline-flex;
+}
+.movieLOGO img {
+  width: auto !important;
+  max-width: 100%;
+  max-height: 80px;
+  position: relative !important;
+  height: 100% !important;
+  vertical-align: middle;
+}
+.middle-info1 {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.filimo-ekhtesasi {
+  width: 85.12px;
+  height: 20px;
+  margin-bottom: 16px;
+  margin-left: 16px;
+  display: inline-flex;
+  align-items: center;
+}
+.filimo-ekhtesasi img {
+  margin-left: 4px;
+  display: flex;
+  width: 20px;
+  height: 20px;
+}
+.filimo-ekhtesasi span {
+  font-weight: 550;
+  font-size: 14px;
+  line-height: 16px;
+  color: #e8e8e8;
+}
+.play-time {
+  width: 156.48px;
+  height: 24px;
+  margin-bottom: 16px;
+  background-color: rgba(0, 0, 0, 0);
+  font-weight: 550;
+  margin-left: 8px;
+  position: relative;
+  font-size: 12px;
+  line-height: 16px;
+  border-radius: 800px;
+  padding: 4px 8px 4px 8px;
+  color: #e8e8e8;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: default;
+  border-style: solid;
+  border: none;
+}
+.play-time img {
+  margin-left: 4px;
+  display: flex;
+  width: 16px;
+  height: 16px;
+}
+.bottom-info1 {
+  width: 100%;
+  height: 93.07px;
+}
+.bottom-info1 div {
+  width: 100%;
+  height: 42.54px;
+}
+.bottom-info1 div a {
+  width: 100%;
+  height: 100%;
+  padding: 12px 24px;
+  font-size: 12px;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #e8e8e8;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  backdrop-filter: blur(20px);
+  border-radius: 8px;
+  position: relative;
+  border-style: solid;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-family: inherit;
+  font-weight: 750;
+  text-align: center;
+  border: none;
+}
+.bottom-info1 div a img {
+  margin-left: 8px;
+  display: flex;
+  align-items: center;
+  width: 16px;
+  height: 16px;
+}
+.bottom-info1 div a div {
+  display: inline-block;
+  vertical-align: middle;
+  width: auto;
+  height: 18.55px;
+}
+.bottom-info1 p {
+  max-width: 100%;
+  font-weight: 550;
+  color: #a1a1a1;
+  font-size: 12px;
+  margin: 16px 0;
+}
+
+.odysse {
+  width: 189px !important;
+  height: 56.41px;
+}
+.odyssetopbox {
+  height: 74.2px;
+}
+.odysseinfo {
+  width: 100%;
+  height: 165.47px;
+  text-align: center;
+  bottom: 25px;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  z-index: 4;
+}
+.toxidermi {
+  height: 225.03px;
+}
+.toxitop {
+  height: 131.96px;
+}
+.toxilogo {
+  width: 139.52px;
+  height: 80px;
+}
+.toxiatag div a {
+  background-color: #e94242;
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0);
+  backdrop-filter: blur(20px);
+}
+.toxiatag div a div {
+  width: 115px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.seat {
+  width: 186px;
+  height: 80px;
+}
+.dooreamir {
+  width: 167px;
+  height: 80px;
+}
+.dooreamirplaytime {
+  width: 171.14px;
+}
+.cancel {
+  width: 164px;
+  height: 80px;
+}
+.cancelplaytime {
+  width: 176px;
+}
+.shefrooni {
+  width: 99px;
+}
+.shefrooniplaytime {
+  width: 165px;
+}
+.roshan {
+  width: 172px;
+}
+.heartofthebeast {
+  height: 96px;
+}
+.heartofthebeast div {
+  width: 114px;
+}
+.heartofthebeastinfo {
+  height: 189.04px;
+  bottom: 25px;
+  align-items: start;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  z-index: 4;
+}
+.kefayat {
+  width: 103px;
+}
+.peperoni {
+  width: 132px;
+}
+.desktop-slider {
+  display: none;
+}

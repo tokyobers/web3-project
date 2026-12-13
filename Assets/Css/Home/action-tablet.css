@@ -1,0 +1,80 @@
+@media (min-width: 425px) and (max-width: 769px) {
+  .action-section {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    padding: 24px 38px;
+  }
+
+  .action {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .action .swiper-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px 12px;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+  }
+
+  .action .swiper-slide {
+    width: 100% !important;
+    min-width: 0;
+    min-height: 0;
+    max-height: none;
+    height: auto;
+    margin: 0 !important;
+    display: block;
+  }
+
+  .action .swiper-slide > a {
+    width: 100%;
+    display: block;
+  }
+
+  .action .relativePosition,
+  .action .bluritem {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 0.75;
+  }
+
+  .action .relativePosition::before {
+    padding-top: 0;
+    height: 100%;
+  }
+
+  .action .hotmoviesimg,
+  .action .mainNotblur,
+  .action .blur1,
+  .action .blur2 {
+    height: 100%;
+  }
+
+  .action .hotmoviesimg img,
+  .action .mainNotblur img,
+  .action .blur1 img,
+  .action .blur2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .action .titlehotmovies {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .action .swiper-scrollbar {
+    display: none !important;
+  }
+  .topside-action div{
+    padding: 0 !important;
+  }
+}

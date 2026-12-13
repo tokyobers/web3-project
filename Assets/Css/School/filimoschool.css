@@ -1,0 +1,51 @@
+.filimoschool {
+  padding-top: 5rem;
+  padding-bottom: 3rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.filimoschool-insidebox {
+  gap: 1rem;
+  align-items: center;
+  flex-direction: column;
+  max-width: 328px;
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+.filimoschool-insidebox img {
+  width: 170px;
+  height: 101px;
+}
+.filimoschool-insidebox p {
+  color: rgb(21 21 21 / 1);
+  line-height: 1.5rem;
+  font-weight: 500;
+  font-size: 1rem;
+  text-align: center;
+}
+.filimoschool-insidebox a {
+  transition-duration: 0.15s;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration-line: none;
+  color: #ffffff;
+  text-align: center;
+  padding: 0 24px;
+  background-color: rgb(230 52 33 / 1);
+  border-radius: 999px;
+  white-space: nowrap;
+  overflow: hidden;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+  cursor: pointer;
+  width: 100%;
+  height: 48px;
+  display: inline-flex;
+  position: relative;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 24px;
+}

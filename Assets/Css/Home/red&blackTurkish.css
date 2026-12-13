@@ -1,0 +1,80 @@
+.redANDblackTURKISHfullBox {
+  width: 100%;
+  height: auto;
+  position: relative;
+  padding: 24px 16px;
+  max-width: 479px;
+}
+.rowHeadertitle {
+  width: auto;
+  height: 37.76px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 550;
+}
+.rowHeadertitle h2 {
+  font-size: 14px;
+  color: #e8e8e8;
+  margin-bottom: 16px;
+}
+.redblackTurkish {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  padding-top: 16px !important;
+}
+.redblackTurkish .swiper-slide {
+  width: 75%;
+  height: auto;
+}
+.redblackTurkish .posters {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 10px;
+}
+.redblackTurkish .posters > div {
+  width: 100%;
+  display: flex !important;
+  position: relative;
+  min-height: 126.6px;
+  max-height: 168.01px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.redblackTurkish .posters > div::before {
+  content: "";
+  display: block;
+  width: 100%;
+  padding-top: 57%;
+}
+.redblackTurkish .photo-poster {
+  border-radius: 8px;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  right: 0;
+}
+.redblackTurkish .photo-poster > img {
+  border-radius: 8px;
+  position: relative !important;
+  height: 100% !important;
+  width: 100% !important;
+  vertical-align: middle;
+  border: 0;
+}
+
+.redblackTurkish .swiper-scrollbar {
+  height: 3px !important;
+  background: #696767 rgba(0, 0, 0, 0) !important;
+  border-radius: 10px;
+}
+
+.redblackTurkish .swiper-scrollbar .swiper-scrollbar-drag {
+  background: #696767  !important;
+  border-radius: 10px;
+}

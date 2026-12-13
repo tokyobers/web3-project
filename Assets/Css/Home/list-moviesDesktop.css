@@ -1,0 +1,30 @@
+@media (min-width: 770px) and (max-width: 2561px) {
+  .list-movies {
+    width: 100%;
+    max-width: none;
+    padding: 24px 38px;
+    margin-top: -270px !important;
+  }
+  .vijeSwiper .swiper-slide {
+    width: 274.738px; /* margin-left: 12px; */
+    max-height: none;
+    height: auto;
+    display: block;
+  }
+.vijeSwiper .posters {
+  display: block;
+  position: relative;
+  overflow: hidden;
+}
+
+.vijeSwiper .hideinfo {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  pointer-events: none;
+}
+
+.vijeSwiper .posters:hover .hideinfo {
+  opacity: 1;
+  visibility: visible;
+}}

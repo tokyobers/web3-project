@@ -1,0 +1,80 @@
+@media (min-width: 425px) and (max-width: 769px) {
+  .tazeha-section {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    padding: 24px 38px;
+  }
+
+  .TazeHa-movie {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .TazeHa-movie .swiper-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px 12px;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+  }
+
+  .TazeHa-movie .swiper-slide {
+    width: 100% !important;
+    min-width: 0;
+    min-height: 0;
+    max-height: none;
+    height: auto;
+    margin: 0 !important;
+    display: block;
+  }
+
+  .TazeHa-movie .swiper-slide > a {
+    width: 100%;
+    display: block;
+  }
+
+  .TazeHa-movie .relativePosition,
+  .TazeHa-movie .bluritem {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 0.75;
+  }
+
+  .TazeHa-movie .relativePosition::before {
+    padding-top: 0;
+    height: 100%;
+  }
+
+  .TazeHa-movie .tazehaimg,
+  .TazeHa-movie .mainNotblur,
+  .TazeHa-movie .blur1,
+  .TazeHa-movie .blur2 {
+    height: 100%;
+  }
+
+  .TazeHa-movie .tazehaimg img,
+  .TazeHa-movie .mainNotblur img,
+  .TazeHa-movie .blur1 img,
+  .TazeHa-movie .blur2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .TazeHa-movie .titletazeha {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .TazeHa-movie .swiper-scrollbar {
+    display: none !important;
+  }
+  .topside-tazeha div {
+    padding: 0 !important;
+  }
+}

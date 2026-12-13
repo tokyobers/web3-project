@@ -1,0 +1,45 @@
+@media (min-width: 770px) and (max-width: 2561px) {
+  .redANDblackTURKISHfullBox {
+    width: 100%;
+    max-width: none;
+    padding: 24px 38px;
+  }
+
+  .redblackTurkish {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .redblackTurkish .swiper-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+  }
+
+  .redblackTurkish .swiper-slide {
+    width: 100% !important;
+    height: auto;
+    margin: 0 !important;
+  }
+
+  .redblackTurkish .posters,
+  .redblackTurkish .posters > div {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    margin-bottom: 0;
+  }
+
+  .redblackTurkish .posters > div::before {
+    padding-top: 57%;
+  }
+
+  .redblackTurkish .swiper-scrollbar {
+    display: none !important;
+  }
+}
